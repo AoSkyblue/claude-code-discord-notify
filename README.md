@@ -40,7 +40,7 @@ sudo apt install jq curl
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-code-discord-notify.git
+git clone https://github.com/AoSkyblue/claude-code-discord-notify.git
 cd claude-code-discord-notify
 bash install.sh
 ```
